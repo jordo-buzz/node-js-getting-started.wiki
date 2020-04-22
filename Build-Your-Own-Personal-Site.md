@@ -54,16 +54,16 @@ This is a fork from the heroku [Node JS Getting Started Repo](https://github.com
 ### Windows Prerequisites (Windows Only!!)
 - [Install Github](https://git-scm.com/download/win)
   - Download the Installer and follow the instructions to install github on your Windows.
-  - Open your Command Prompt (Programs -> Command Prompt)
+  - Open the Git Shell
   - Type `git --version` to doublecheck that it's installed properly.
 
 - [Install Heroku](https://cli-assets.heroku.com/heroku-x64.exe)
   - Download the Installer and follow the instructions to install Heroku on your Windows.
-  - Open Command Prompt and use `heroku --version` to check that it's installed properly
+  - Open Windows Power Shell and use `heroku --version` to check that it's installed properly
 
 - [Install Node](https://nodejs.org/dist/v12.16.2/node-v12.16.2-x86.msi)
   - Download the Installer and follow the instructions to install Node on your Windows.
-  - Open Command Prompt and use `node --version` to check that it's installed properly
+  - Open Windows Power Shell and use `node --version` to check that it's installed properly
 
 ## Steps
 
@@ -127,4 +127,49 @@ $ heroku open
 - The idea is that you can build off of this starter site and add whatever you'd like. In upcoming tutorials we'll personalize everything about this site, but for now have fun with it and see what you can update! I added a picture, my linkedin, and my github.
 
 
- 
+### Test Out Your Changes!!
+- The flow for quickly testing out changes to your site is the following:
+
+  - Update some code, say your [`views/pages/index.ejs`](https://github.com/joor-jordanb/node-js-getting-started/blob/master/views/pages/index.ejs#L16)
+
+  - Go to `localhost:5000` in your browser, refresh the page and you should see your changes
+
+    - If you don't see anything, go to your Terminal/Power Shell -> Go to your repo -> `npm start`
+
+  - Once you are satisfied, we need to push the changes to git so that heroku knows what to deploy. To do this:
+
+    - Go to your Terminal/Github Shell and run:
+    ```
+    $ git status
+         <it will output the files that have changed, IN RED>
+
+    $ git add views public
+        <it will output the files that have changed, IN GREEN>
+    ```
+
+    - Do not pay attention to any other files besides the ones in `views` and `public`
+
+    - We just performed the `git add` command, which is known as "staging". This means "get my files ready to be uploaded to Git, but don't upload them quite yet".
+
+    - Next:
+    ```
+    $ git commit -m "personal site update"
+    ```
+
+    - Here we are "committing", it's special Github language which means "checkpoint"-ing. We're just letting github know what we're going to include when we upload.
+
+    - You can put whatever you want in the quotes after the `-m`, it's just a message to mark the commit with
+
+    - Now we need to send everything to Git. Do:
+    ```
+    $ git push
+    ```
+
+  - Finally to get Heroku to deploy the latest code from Github, all you need to do is:
+
+    ```
+    $ git push heroku master
+    $ heroku open
+    ```
+
+:D
