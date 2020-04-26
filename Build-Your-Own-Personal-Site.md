@@ -172,4 +172,56 @@ $ heroku open
     $ heroku open
     ```
 
-:D
+### Subbing in a Template
+Our site is beautiful, but there are so many templates we can use to make it even better. **NOTE (IMPORTANT)** - Make sure not to steal anyone's intellectual property. Here we'll talk about licensing and giving credit where credit is due, especially for these HTML + CSS templates.
+
+From [templated.co]()s FAQ page:
+![image](https://user-images.githubusercontent.com/41012778/80320436-582f2780-87e4-11ea-8385-36389ad1f6d0.png)
+
+Template Sites
+- [templated.co](https://templated.co/)
+- [HTML5 Up](https://html5up.net/)
+
+#### Steps
+We will simply replace the HTML code for the site we just deployed with the HTML code from a template.
+
+- **Step 1**: Pick your template
+
+![image](https://user-images.githubusercontent.com/41012778/80320516-d8558d00-87e4-11ea-84b9-307bb054f324.png)
+
+  - Here, I've picked the ['Industrious' template](https://templated.co/industrious) from [templated.co](https://templated.co/).
+
+- **Step 2**: Download the template
+  - Download the template by clicking the button in the top right
+  - This will likely download a zip file containing all of the template files to your Downloads folder
+
+![image](https://user-images.githubusercontent.com/41012778/80320579-384c3380-87e5-11ea-97e5-74b4bef31bf5.png)
+
+- **Step 3**: Copy the template to your starter project
+  - We want to simply copy from our Downloads folder (or wherever we downloaded the template) to the top level of our project (under `node-js-getting-started`)
+![image](https://user-images.githubusercontent.com/41012778/80320683-d8a25800-87e5-11ea-8099-e5eefa1ad9c6.png)
+
+- **Step 4**: Tell Express to use the template's HTML
+  - Go to your `index.js` file (should be at the top level of your project) and make it look like this:
+
+```js
+express()
+  .use('/', express.static(path.join(__dirname, '<NAME OF YOUR TEMPLATE FOLDER>')))
+  .listen(PORT, () => console.log(`Listening on ${ PORT }`))
+```
+![image](https://user-images.githubusercontent.com/41012778/80320857-f3c19780-87e6-11ea-83da-e45f892c9f71.png)
+
+
+- Run the application locally:
+```
+npm start
+```
+
+- Go to `localhost:5000` and you should see your template!! Next, we'll update the template with all of your information and deploy it to Heroku:
+
+![image](https://user-images.githubusercontent.com/41012778/80320934-66cb0e00-87e7-11ea-8898-792120363e02.png)
+
+
+- **Step 5**: Personalize the Template (Coming Soon)
+- **Step 6**: Redeploy!
+  - [Test out Changes and Redeploy to Heroku](https://github.com/joor-jordanb/node-js-getting-started/wiki/Build-Your-Own-Personal-Site/_edit#test-out-your-changes)
