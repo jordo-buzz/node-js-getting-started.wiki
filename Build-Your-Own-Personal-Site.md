@@ -224,4 +224,4 @@ npm start
 
 - **Step 5**: Personalize the Template (Coming Soon)
 - **Step 6**: Redeploy!
-  - [Test out Changes and Redeploy to Heroku](https://github.com/joor-jordanb/node-js-getting-started/wiki/Build-Your-Own-Personal-Site/_edit#test-out-your-changes)
+  - [Test out Changes and Redeploy to Heroku](https://github.com/joor-jordanb/node-js-getting-started/wiki/Build-Your-Own-Personal-Site/#test-out-your-changes)
