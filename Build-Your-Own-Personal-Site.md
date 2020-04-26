@@ -10,8 +10,8 @@ This is a fork from the heroku [Node JS Getting Started Repo](https://github.com
   - Heroku will be our “cloud application platform” (oooo fancy) but really it’s just gonna host / serve our website for us from the cloud.
 
 ### Other Helpful Resources:
-- Github Notes / Cheat Sheet (TODO)
-- Command Line Notes / Cheat Sheet (TODO)
+- [Github Notes / Cheat Sheet](https://github.com/joor-jordanb/node-js-getting-started/wiki/Github-CheatSheet)
+- [Command Line Notes / Cheat Sheet](https://github.com/joor-jordanb/node-js-getting-started/wiki/Command-Line-CheatSheet)
 
 ### Mac Prerequisites (Mac Only!!)
 
